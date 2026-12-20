@@ -1,0 +1,100 @@
+/* هویت فضای داخلی پرتوراه: پالت Coolors مصوب (۱۸۳۴۵۱ آبی عمیق، A9501C زنگاری، D4AF83 شنی، EDB84F طلایی، F3ECDE کرمی).
+   بعد از main.css بارگذاری می‌شود. رنگ سه حوزه: تحصیل آبی عمیق، کار زنگاری، زندگی شخصی قهوه‌ای شنی. */
+:root{--cream:#F3ECDE;--navy:#183451;--navy2:#24506F;--gold:#EDB84F;--tan:#D4AF83;--rust:#A9501C;--brown:#8C5E3C;
+  --d-academic:#183451;--d-work:#A9501C;--d-personal:#8C5E3C;--line:#E3D5B8}
+
+/* کارت خوش‌آمد */
+.greet{background:radial-gradient(120% 120% at 100% 0%,rgba(237,184,79,.34),transparent 55%),linear-gradient(150deg,#122B44 0%,#183451 55%,#245077 100%);box-shadow:0 18px 38px rgba(24,52,81,.3),inset 0 1px 0 rgba(255,255,255,.16)}
+.greet p,.greet .date span{color:#F6E4B6}
+
+/* کارت‌های سه حوزه: هر حوزه رنگ خودش را دارد */
+.areas .area{background:linear-gradient(160deg,#245077 0%,#183451 100%);box-shadow:0 12px 26px rgba(24,52,81,.28),inset 0 1px 0 rgba(255,255,255,.18)}
+.areas .area.work{background:linear-gradient(160deg,#C9672B 0%,#A9501C 55%,#7E3A12 100%);box-shadow:0 12px 26px rgba(169,80,28,.3),inset 0 1px 0 rgba(255,255,255,.2)}
+.areas .area.personal{background:linear-gradient(160deg,#B58A5B 0%,#8C5E3C 55%,#6B4429 100%);box-shadow:0 12px 26px rgba(140,94,60,.3),inset 0 1px 0 rgba(255,255,255,.2)}
+.areas .area small,.areas .am small{color:#F3ECDE}
+.areas .area .ai{background:linear-gradient(135deg,#F6D58B,#EDB84F);color:#183451}
+
+/* برچسب‌ها و ردیف‌های برنامه بر اساس حوزه */
+.tag{background:#DDE6EE;color:#183451}
+.tag.work{background:#F5DCC9;color:#7E3A12}.tag.gold{background:#F6E4B6;color:#7A4A12}
+.tag.personal{background:#EBDCCB;color:#5E3B20}
+.agenda.academic span{background:#DDE6EE;color:#183451}.agenda.work span{background:#F5DCC9;color:#7E3A12}.agenda.personal span{background:#EBDCCB;color:#5E3B20}
+
+/* نوار حالت آزمایشی: کوچک و کم‌مزاحمت */
+.demobar{display:inline-flex;max-width:100%;margin:0 0 8px;padding:2px 12px;border-radius:99px;background:transparent;border:1px dashed rgba(122,74,18,.4);color:#7A4A12;font-size:.72rem;gap:4px 10px;justify-content:flex-start}
+.demobar button{min-height:28px;font-size:.72rem;color:#183451}
+
+/* ---------- صفحهٔ حوزه: دفترچهٔ باز ---------- */
+.nbk{--c:var(--d-academic);--cover:#183451;position:relative;display:grid;gap:0;filter:drop-shadow(0 16px 26px rgba(24,52,81,.2))}
+.nbk.work{--c:var(--d-work);--cover:#A9501C}.nbk.personal{--c:var(--d-personal);--cover:#8C5E3C}
+.nbk-cover{display:flex;align-items:center;gap:14px;padding:18px 20px 22px;border-radius:22px 22px 0 0;color:#FBF3DC;background:linear-gradient(160deg,color-mix(in srgb,var(--cover) 82%,#fff),var(--cover) 60%,color-mix(in srgb,var(--cover) 70%,#000));border-bottom:3px solid var(--gold)}
+.nbk-cover h2{margin:0;font-size:1.25rem;color:#FFF8E8}.nbk-cover small{color:#F3E2B8}
+.nbk-ic{width:48px;height:48px;border-radius:14px;display:grid;place-items:center;background:linear-gradient(135deg,#F6D58B,#EDB84F);color:#183451;flex:none}
+.nbk-sheet{position:relative;display:grid;gap:0;padding:10px 16px 12px 14px;padding-inline-start:46px;margin-top:-6px;border-radius:0 0 18px 18px;background:#FFFBF2;border:1px solid var(--line);border-top:0}
+.nbk-rings{position:absolute;inset-block:0;inset-inline-start:12px;width:20px;background:radial-gradient(circle at 50% 50%,#EFE6D3 0 3.2px,#6B7480 3.6px 5px,transparent 5.4px) 50% 8px/100% 36px repeat-y}
+.nbk-row{position:relative;display:flex;align-items:center;gap:12px;min-height:56px;padding:6px 6px 6px 8px;border-bottom:1px dashed rgba(24,52,81,.16);transition:background-color .25s,transform .3s var(--ease)}
+.nbk-row:last-child{border-bottom:0}
+.nbk-row:hover{background:rgba(237,184,79,.14)}.nbk-row:active{transform:scale(.99)}
+.nbk-row b{display:block;font-size:.98rem;color:var(--ink)}.nbk-row small{font-size:.76rem}
+.nbk-row em{font-style:normal;font-size:.72rem;color:var(--c);font-weight:700;width:24px;height:24px;border-radius:50%;display:grid;place-items:center;border:1.5px solid var(--c);flex:none}
+.nbk-tab{position:absolute;inset-inline-end:-17px;top:10px;width:14px;height:36px;border-radius:8px 0 0 8px;background:var(--tabc,var(--gold));box-shadow:2px 2px 5px rgba(24,52,81,.25)}
+.nbk-row:nth-child(5n+1){--tabc:#EDB84F}.nbk-row:nth-child(5n+2){--tabc:#D4AF83}.nbk-row:nth-child(5n+3){--tabc:#A9501C}.nbk-row:nth-child(5n+4){--tabc:#24506F}.nbk-row:nth-child(5n+5){--tabc:#9CB79F}
+@media(min-width:900px){.nbk-row{min-height:62px}}
+@media(prefers-reduced-motion:reduce){.nbk-row{transition:none}}
+
+/* ---------- لودر با لوگو ---------- */
+.sl{--s:160px;position:relative;width:var(--s);height:var(--s);isolation:isolate;border:4px solid #1D2638;border-radius:50%;overflow:hidden;background:#0B1120;
+  box-shadow:-5px -5px 6px rgba(255,255,255,.1),10px 10px 14px rgba(0,0,0,.4),inset -5px -5px 6px rgba(255,255,255,.12),inset 10px 10px 12px rgba(0,0,0,.45)}
+.sl-glow{position:absolute;inset:0;border-radius:50%;z-index:0;background-image:linear-gradient(-225deg,#E07A5F 0%,#F2C261 45%,#FFF3C4 100%);filter:blur(calc(var(--s)*.125));animation:sl-spin 1.4s linear infinite}
+.sl-disc{position:absolute;inset:calc(var(--s)*.16);z-index:1;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle at 50% 32%,#17253D,#0B1120 75%);border:2px solid rgba(242,194,97,.45);box-shadow:inset -2px -2px 6px rgba(255,255,255,.12),inset 3px 3px 8px rgba(0,0,0,.6)}
+.splash .sl-disc .logo,.sl-disc .logo{width:64%;height:64%;object-fit:contain}
+@keyframes sl-spin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.sl-glow{animation-duration:8s}}
+.splash h1{margin:6px 0 0}
+
+/* ---------- منوی چرخ‌دنده ---------- */
+.pmenu hr.pm-sep{border:0;height:1px;margin:4px 8px;background:rgba(24,52,81,.14)}
+.pmenu button.danger{color:#B3261E}.pmenu button.danger:active{background:#FCE4E1}
+.qs{position:relative}.qmenu{left:0;right:auto;width:200px;animation:fade .18s ease}
+
+/* ---------- انتقال نرم بین صفحه‌ها: خروج سریع، ورود آرام ---------- */
+.pg-enter-active{transition:opacity .24s ease,transform .3s cubic-bezier(.22,1,.36,1)}
+.pg-leave-active{transition:opacity .09s ease}
+.pg-enter-from{opacity:0;transform:translateY(8px)}.pg-leave-to{opacity:0}
+html.pub-bg,html.pub-bg body{background:#0B1120}
+html.pub-bg body::before{display:none}
+@media(prefers-reduced-motion:reduce){.pg-enter-active,.pg-leave-active{transition:none}.pg-enter-from{transform:none}}
+
+/* ---------- اسکرول‌بار طلایی ---------- */
+html{scrollbar-width:thin;scrollbar-color:#D99E32 transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{background:linear-gradient(180deg,#F2C261,#D99E32);border-radius:10px;border:2px solid transparent;background-clip:content-box}
+::-webkit-scrollbar-thumb:hover{background:linear-gradient(180deg,#FFD98A,#E8AE3F);background-clip:content-box}
+html.pub-bg{scrollbar-color:#D99E32 #0B1120}html.pub-bg ::-webkit-scrollbar-track{background:#0B1120}
+
+.avatar svg{width:58%;height:58%;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+
+/* تغییر بخش‌های برنامه من: ورود نرم، بدون پرش ارتفاع */
+.myplan{min-height:70vh}
+.myplan .tabpane{display:grid;gap:inherit;animation:tab-in .3s var(--ease) both}
+@keyframes tab-in{from{opacity:0;transform:translateY(6px)}}
+.ptabs button,.dchips button,.check,.seg button{transition:background-color .3s,color .3s,border-color .3s,transform .25s}
+.seg .pill{transition:transform .38s cubic-bezier(.22,1,.36,1)}
+@media(prefers-reduced-motion:reduce){.myplan .tabpane{animation:none}}
+
+/* ---------- تنظیمات و پروفایل ---------- */
+.setpage .setgrp{display:grid;gap:8px}.setpage .setgrp>h3,.setgh{margin:0 4px;font-size:.88rem;color:var(--muted,#5F6B78);font-weight:700}
+.setuser{display:flex;align-items:center;gap:12px;color:inherit}.setuser b{display:block}.setuser small{color:var(--muted,#5F6B78)}
+.setuser>svg{width:18px;height:18px;fill:none;stroke:currentColor;stroke-width:2;opacity:.5}
+.setuser .avatar,.proh .avatar{display:grid;place-items:center;width:46px;height:46px;border-radius:50%;background:#183451;color:#FFF8E8;overflow:hidden;flex:none}.proh .avatar.big{width:84px;height:84px}
+.setuser .avatar img,.proh .avatar img{width:100%;height:100%;object-fit:cover}
+.proh{display:grid;justify-items:center;gap:8px;margin-bottom:6px}
+.rowv{display:flex;justify-content:space-between;align-items:center;margin:0 0 10px}.rowv small{color:var(--muted,#5F6B78)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+.acc details{border-bottom:1px solid var(--line)}.acc details:last-child{border-bottom:0}
+.acc summary{cursor:pointer;padding:12px 2px;font-weight:700;list-style:none;display:flex;justify-content:space-between;align-items:center}
+.acc summary::after{content:"+";color:var(--rust);font-size:1.2rem;transition:transform .3s}.acc details[open] summary::after{transform:rotate(45deg)}
+.acc details p,.acc details ol{margin:0 0 12px;padding-inline-start:18px;line-height:2;color:var(--muted,#5F6B78)}
+.rows{padding:4px 12px}.rowbtn{display:flex;align-items:center;gap:10px;width:100%;min-height:52px;padding:0 4px;text-align:start;font:inherit;font-weight:600;border-bottom:1px solid var(--line);color:inherit}
+.rowbtn:last-child{border-bottom:0}.rowbtn svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}.rowbtn.red{color:#B3261E}
